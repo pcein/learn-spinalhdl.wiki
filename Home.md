@@ -50,3 +50,37 @@ object Operators2 {
     }
 }
 ```
+
+## Val and Var
+### Example 1
+```
+object ValAndVar1 {
+    def main(args: Array[String]): Unit = {
+        val x = Array(1, 2, 3)
+        x = Array(10, 20, 30)
+
+    }
+}
+```
+
+### Example 2
+```
+object ValAndVar2 {
+    def main(args: Array[String]): Unit = {
+        var x = Array(1, 2, 3)
+        x = Array(10, 20, 30)
+        println(x(0))
+    }
+}
+```
+
+### Example 3
+```
+object ValAndVar3 {
+    def main(args: Array[String]): Unit = {
+        val x = Array(1, 2, 3)
+        x(0) = 10
+        println(x(0))
+    }
+}
+```
