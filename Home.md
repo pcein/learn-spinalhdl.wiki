@@ -57,6 +57,7 @@ object Operators2 {
 object ValAndVar1 {
     def main(args: Array[String]): Unit = {
         val x = Array(1, 2, 3)
+        // Compile error. Can't rebind a val
         x = Array(10, 20, 30)
 
     }
@@ -68,6 +69,7 @@ object ValAndVar1 {
 object ValAndVar2 {
     def main(args: Array[String]): Unit = {
         var x = Array(1, 2, 3)
+        // No problem, can reassign to a var
         x = Array(10, 20, 30)
         println(x(0))
     }
@@ -79,6 +81,8 @@ object ValAndVar2 {
 object ValAndVar3 {
     def main(args: Array[String]): Unit = {
         val x = Array(1, 2, 3)
+        // Even though we can't reassign to "x", we 
+        // can change "x" because it is a mutable Scala object.
         x(0) = 10
         println(x(0))
     }
