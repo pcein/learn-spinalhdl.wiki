@@ -9,7 +9,21 @@ object Hello {
     }
 }
 ```
+## Type Inference
 
+Scala is statically typed, but types are inferred in almost all contexts.
+
+```
+object Infer1 {
+    def main(args: Array[String]): Unit = {
+        // Explicit type specification
+        val x:Int = 20
+        // Scala will infer types. Type of "y"
+        // is Int.
+        val y = 10
+    }
+}
+```
 ## Define functions using def
 ```
 object Def1 {
