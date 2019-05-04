@@ -18,6 +18,9 @@ object Operators1 {
     def main(args: Array[String]): Unit = {
             val msg = "Hello,world"
             val newmsg = msg.toUpperCase
+            // Without the import, the next line will give
+            // a warning. This notation is not encouraged, but
+            // Spinal code seems to be using it liberally.
             val newmsg2 = (msg toUpperCase)
             println("newmsg = "+ newmsg)
             println("newmsg2 = " + newmsg2)
