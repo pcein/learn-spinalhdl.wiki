@@ -179,6 +179,7 @@ object Class1 {
 }
 ```
 ### Example 2 - Constructor
+
 ```
 class Student(first: String, last: String) {
     val firstName = first
@@ -188,6 +189,24 @@ class Student(first: String, last: String) {
 }
 
 object Class2 {
+    def main(args: Array[String]):Unit = {
+        val s = new Student("Foo", "Bar")
+        println(s.name)
+    }
+}
+```
+### Example 3 - Constructor
+
+Note that we are now prefixing the constructor arguments with "val"; this
+automatically sets them up as fields of the created object thereby avoiding
+unnecessary boilerplate.
+
+```
+class Student(val firstName: String, val lastName: String) {
+    def name = firstName + " " + lastName
+}
+
+object Class3 {
     def main(args: Array[String]):Unit = {
         val s = new Student("Foo", "Bar")
         println(s.name)
