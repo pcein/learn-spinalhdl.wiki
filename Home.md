@@ -1,4 +1,5 @@
 Welcome to the learn-spinalhdl wiki!
+# Scala Crash Course!
 
 ## Hello, world
 ```
