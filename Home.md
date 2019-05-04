@@ -82,7 +82,8 @@ object ValAndVar3 {
     def main(args: Array[String]): Unit = {
         val x = Array(1, 2, 3)
         // Even though we can't reassign to "x", we 
-        // can change "x" because it is a mutable Scala object.
+        // can  change the object that "x" refers to
+        // because it is a mutable Scala object.
         x(0) = 10
         println(x(0))
     }
