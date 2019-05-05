@@ -347,3 +347,25 @@ object Traits2 {
     }
 }
 ```
+### Example 3
+Important: This gives a warning as we are not checking for all possible values of Color!
+
+```
+sealed trait Color {}
+
+case object Red extends Color
+case object Green extends Color
+case object Blue extends Color
+
+object Traits3 {
+    def main(args: Array[String]):Unit = {
+        val c1:Color = Red
+        val s = c1 match {
+            case Red => "red"
+            case Green => "green"
+        }
+        println(s)
+    }
+}
+
+```
