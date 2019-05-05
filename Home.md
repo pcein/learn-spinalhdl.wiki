@@ -2,6 +2,8 @@ Welcome to the learn-spinalhdl wiki!
 # Scala Crash Course!
 
 ## Hello, world
+We can directly define objects in Scala!
+
 ```
 object Hello {
     def main(args: Array[String]): Unit = {
