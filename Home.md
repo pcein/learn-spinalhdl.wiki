@@ -309,3 +309,41 @@ object Map1 {
     }
 }
 ```
+
+## Traits
+### Example 1
+```
+sealed trait Color {}
+
+case object Red extends Color
+case object Green extends Color
+
+object Traits1 {
+    def main(args: Array[String]):Unit = {
+        val c1:Color = Red
+        val s = c1 match {
+            case Red => "red"
+            case Green => "green"
+        }
+        println(s)
+    }
+}
+```
+### Example 2
+```
+sealed trait Option {}
+
+case object None extends Option
+final case class Some(x: Int) extends Option
+
+object Traits2 {
+    def main(args: Array[String]):Unit = {
+        val o1:Option = Some(10)
+        val s = o1 match {
+            case Some(x) => "Some: " + x
+            case None => "None"
+        }
+        println(s)
+    }
+}
+```
