@@ -44,9 +44,7 @@ Some of the interesting points:
 
 1. The scala code uses some small tricks to make the code look like a DSL (I am wondering why they decided to do it this way) - like say writing "8 bits" instead of "8.bits", "in Bool" instead of "in.Bool".
 
-1. The "component" defines a Verilog module and the bundle defines its interface (i/o pins).
-
-1. The "io" bundle (looks like it must be named as "io" itself) defines the external interfaces of the verilog module.
+1. The "component" defines a Verilog module and the bundle defines its interface (i/o pins); looks like the bundle must be named as "io" itself.
 
 1. "Bundle" is a class; I was initially surprised by how we can instantiate a class with arbitrary members stored in it ... but it looks like Scala supports [structural typing](https://dzone.com/articles/duck-typing-scala-structural) and that may be how it is done.
 
