@@ -46,3 +46,10 @@ Some of the interesting points:
 
 1. The "component" defines a Verilog module and the bundle defines its interface (i/o pins).
 
+1. The "io" bundle (looks like it must be named as "io" itself) defines the external interfaces of the verilog module.
+
+1. "Bundle" is a class; I was initially surprised by how we can instantiate a class with arbitrary members stored in it ... but it looks like Scala supports [structural typing](https://dzone.com/articles/duck-typing-scala-structural) and that may be how it is done.
+
+1. Don't confuse := with assignment; it is a function which is dressed up to look like an operator.
+
+
